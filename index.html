@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game PC Requirements Library</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Rajdhani:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<script>
+    if (localStorage.getItem('loggedIn') !== 'true') {
+        window.location.href = 'login.html';
+    }
+</script>
+<body>
+
+<header>
+    <div class="container">
+        <h1 class="logo"><span>PC</span> Requirements Library</h1>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="games.html">Games</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="news.html">News</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main class="hero">
+    <div class="container">
+        <h2>Welcome to Game PC Requirements Library</h2>
+        <p>click here to explore games</p>
+        <a href="games.html">
+    <button class="cta-button">Explore Games</button>
+</a>
+    </div>
+</main>
+
+</body>
+</html>
